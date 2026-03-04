@@ -873,6 +873,15 @@ const (
 	OpenSearchPartitionInstanceTypeR6gd16xlargeSearch     OpenSearchPartitionInstanceType = "r6gd.16xlarge.search"
 	OpenSearchPartitionInstanceTypeT4gSmallSearch         OpenSearchPartitionInstanceType = "t4g.small.search"
 	OpenSearchPartitionInstanceTypeT4gMediumSearch        OpenSearchPartitionInstanceType = "t4g.medium.search"
+	OpenSearchPartitionInstanceTypeOi2LargeSearch         OpenSearchPartitionInstanceType = "oi2.large.search"
+	OpenSearchPartitionInstanceTypeOi2XlargeSearch        OpenSearchPartitionInstanceType = "oi2.xlarge.search"
+	OpenSearchPartitionInstanceTypeOi22xlargeSearch       OpenSearchPartitionInstanceType = "oi2.2xlarge.search"
+	OpenSearchPartitionInstanceTypeOi24xlargeSearch       OpenSearchPartitionInstanceType = "oi2.4xlarge.search"
+	OpenSearchPartitionInstanceTypeOi28xlargeSearch       OpenSearchPartitionInstanceType = "oi2.8xlarge.search"
+	OpenSearchPartitionInstanceTypeOi212xlargeSearch      OpenSearchPartitionInstanceType = "oi2.12xlarge.search"
+	OpenSearchPartitionInstanceTypeOi216xlargeSearch      OpenSearchPartitionInstanceType = "oi2.16xlarge.search"
+	OpenSearchPartitionInstanceTypeOi224xlargeSearch      OpenSearchPartitionInstanceType = "oi2.24xlarge.search"
+	OpenSearchPartitionInstanceTypeOi232xlargeSearch      OpenSearchPartitionInstanceType = "oi2.32xlarge.search"
 )
 
 // Values returns all known values for OpenSearchPartitionInstanceType. Note that
@@ -985,6 +994,15 @@ func (OpenSearchPartitionInstanceType) Values() []OpenSearchPartitionInstanceTyp
 		"r6gd.16xlarge.search",
 		"t4g.small.search",
 		"t4g.medium.search",
+		"oi2.large.search",
+		"oi2.xlarge.search",
+		"oi2.2xlarge.search",
+		"oi2.4xlarge.search",
+		"oi2.8xlarge.search",
+		"oi2.12xlarge.search",
+		"oi2.16xlarge.search",
+		"oi2.24xlarge.search",
+		"oi2.32xlarge.search",
 	}
 }
 
@@ -995,6 +1013,11 @@ const (
 	OpenSearchWarmPartitionInstanceTypeUltrawarm1MediumSearch OpenSearchWarmPartitionInstanceType = "ultrawarm1.medium.search"
 	OpenSearchWarmPartitionInstanceTypeUltrawarm1LargeSearch  OpenSearchWarmPartitionInstanceType = "ultrawarm1.large.search"
 	OpenSearchWarmPartitionInstanceTypeUltrawarm1XlargeSearch OpenSearchWarmPartitionInstanceType = "ultrawarm1.xlarge.search"
+	OpenSearchWarmPartitionInstanceTypeOi2LargeSearch         OpenSearchWarmPartitionInstanceType = "oi2.large.search"
+	OpenSearchWarmPartitionInstanceTypeOi2XlargeSearch        OpenSearchWarmPartitionInstanceType = "oi2.xlarge.search"
+	OpenSearchWarmPartitionInstanceTypeOi22xlargeSearch       OpenSearchWarmPartitionInstanceType = "oi2.2xlarge.search"
+	OpenSearchWarmPartitionInstanceTypeOi24xlargeSearch       OpenSearchWarmPartitionInstanceType = "oi2.4xlarge.search"
+	OpenSearchWarmPartitionInstanceTypeOi28xlargeSearch       OpenSearchWarmPartitionInstanceType = "oi2.8xlarge.search"
 )
 
 // Values returns all known values for OpenSearchWarmPartitionInstanceType. Note
@@ -1007,6 +1030,11 @@ func (OpenSearchWarmPartitionInstanceType) Values() []OpenSearchWarmPartitionIns
 		"ultrawarm1.medium.search",
 		"ultrawarm1.large.search",
 		"ultrawarm1.xlarge.search",
+		"oi2.large.search",
+		"oi2.xlarge.search",
+		"oi2.2xlarge.search",
+		"oi2.4xlarge.search",
+		"oi2.8xlarge.search",
 	}
 }
 

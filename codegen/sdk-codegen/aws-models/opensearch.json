@@ -12069,6 +12069,60 @@
                     "traits": {
                         "smithy.api#enumValue": "t4g.medium.search"
                     }
+                },
+                "oi2_large_search": {
+                    "target": "smithy.api#Unit",
+                    "traits": {
+                        "smithy.api#enumValue": "oi2.large.search"
+                    }
+                },
+                "oi2_xlarge_search": {
+                    "target": "smithy.api#Unit",
+                    "traits": {
+                        "smithy.api#enumValue": "oi2.xlarge.search"
+                    }
+                },
+                "oi2_2xlarge_search": {
+                    "target": "smithy.api#Unit",
+                    "traits": {
+                        "smithy.api#enumValue": "oi2.2xlarge.search"
+                    }
+                },
+                "oi2_4xlarge_search": {
+                    "target": "smithy.api#Unit",
+                    "traits": {
+                        "smithy.api#enumValue": "oi2.4xlarge.search"
+                    }
+                },
+                "oi2_8xlarge_search": {
+                    "target": "smithy.api#Unit",
+                    "traits": {
+                        "smithy.api#enumValue": "oi2.8xlarge.search"
+                    }
+                },
+                "oi2_12xlarge_search": {
+                    "target": "smithy.api#Unit",
+                    "traits": {
+                        "smithy.api#enumValue": "oi2.12xlarge.search"
+                    }
+                },
+                "oi2_16xlarge_search": {
+                    "target": "smithy.api#Unit",
+                    "traits": {
+                        "smithy.api#enumValue": "oi2.16xlarge.search"
+                    }
+                },
+                "oi2_24xlarge_search": {
+                    "target": "smithy.api#Unit",
+                    "traits": {
+                        "smithy.api#enumValue": "oi2.24xlarge.search"
+                    }
+                },
+                "oi2_32xlarge_search": {
+                    "target": "smithy.api#Unit",
+                    "traits": {
+                        "smithy.api#enumValue": "oi2.32xlarge.search"
+                    }
                 }
             }
         },
@@ -12091,6 +12145,36 @@
                     "target": "smithy.api#Unit",
                     "traits": {
                         "smithy.api#enumValue": "ultrawarm1.xlarge.search"
+                    }
+                },
+                "oi2_large_search": {
+                    "target": "smithy.api#Unit",
+                    "traits": {
+                        "smithy.api#enumValue": "oi2.large.search"
+                    }
+                },
+                "oi2_xlarge_search": {
+                    "target": "smithy.api#Unit",
+                    "traits": {
+                        "smithy.api#enumValue": "oi2.xlarge.search"
+                    }
+                },
+                "oi2_2xlarge_search": {
+                    "target": "smithy.api#Unit",
+                    "traits": {
+                        "smithy.api#enumValue": "oi2.2xlarge.search"
+                    }
+                },
+                "oi2_4xlarge_search": {
+                    "target": "smithy.api#Unit",
+                    "traits": {
+                        "smithy.api#enumValue": "oi2.4xlarge.search"
+                    }
+                },
+                "oi2_8xlarge_search": {
+                    "target": "smithy.api#Unit",
+                    "traits": {
+                        "smithy.api#enumValue": "oi2.8xlarge.search"
                     }
                 }
             }
